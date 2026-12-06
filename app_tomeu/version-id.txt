@@ -1,5 +1,5 @@
 {
-    "iteration": 16,
-    "version": "1.8.3",
-    "message": "• Pinyin realtime kini membedakan liǎo dan le pada 了 berdasarkan konteks\n• Tombol suara di kamus kini mengucapkan pinyin sesuai bacaan setiap entri varian\n• Pencarian pinyin ketika menambahkan kosakata kini hanya menampilkan kata yang sama persis\n• Memperbaiki masalah salah membuka kosakata saat mengetuk kata pada video di playlist\n• Memperbaiki posisi pemutaran video yang kembali ke awal saat keluar dari video player\n• Memperbaiki video lokal yang tidak diputar otomatis saat berpindah ke video berikutnya di playlist\n• Peningkatan posisi seek bar dan tombol kontrol pada video player"
+    "iteration": 17,
+    "version": "1.8.5",
+    "message": "• Membuka playlist kini otomatis menggulir ke item yang sedang diputar.\n• Pemutaran video dijeda sementara saat membuat atau menerjemahkan subtitle, lalu dilanjutkan otomatis setelah selesai.\n• Video kini diputar otomatis saat dibuka jika subtitle utama sudah dimuat.\n• Peningkatan akurasi Pinyin untuk 娜 (nà), 姊姊 (jiějie), dan 學姊 (xuéjiě)."
 }

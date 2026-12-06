@@ -1,5 +1,5 @@
 {
-    "iteration": 16,
-    "version": "1.8.3",
-    "message": "• Realtime pinyin now distinguishes between liǎo and le for 了 based on context\n• Dictionary speak button now pronounces the pinyin of each variant entry\n• Enforced exact word matching in pinyin lookup when collecting a vocab\n• Fixed tapping a word opening the wrong saved vocabulary item across playlist\n• Fixed video playback position resetting to the beginning when leaving the player\n• Fixed local videos not playing automatically when advancing to the next video in a playlist\n• Improved seek bar and control button positioning in the video player"
+    "iteration": 17,
+    "version": "1.8.5",
+    "message": "• Opening a playlist now auto-scrolls to the current item.\n• Video playback pauses during subtitle generation and translation, then resumes automatically when done.\n• Videos auto-play on open when the primary subtitle is already loaded.\n• Improved Pinyin accuracy for 娜 (nà), 姊姊 (jiějie), and 學姊 (xuéjiě)."
 }
